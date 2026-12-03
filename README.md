@@ -1,5 +1,16 @@
 # Goldbach Research 协作记录 + Lean 形式化骨架
 
+> ### 最新状态（2026-12-03）
+> - **账号迁移**：原 wufangsihan-bit 已被 GitHub 封禁（403），本仓库现由 **wufanghan703-commits** 维护，内容与旧镜像一致并新增 Day-3 文档。
+> - **当前主线：antispike 文档线**（L-goldbach-frontier-antispike-shift-transfer，3320 分）。该租约系旧 handle 登记，已不可提交；用户决定保留文档线、不领新题。
+> - **机器验证的 headline**（dyadic/FrontierAntispikeUncond.lean）：
+>   rozen_iff_major_bound_uncond —— 冻结任务 ⟺ Re(major n) ≤ Re(goldbachMass n) + ε·n，
+>   其中 deepMinor n = goldbachMass n − major n（dyadic/FrontierAntispikeSplit.lean）、
+>   goldbachMass n = 0 ↔ 无素对 p+q=n（dyadic/FrontierAntispikeGoldbach.lean），
+>   矩假设由平台已验证的 FrontierUncondDeepSecondMoment 本地编译后消掉（dyadic/FrontierAntispikeUncond.lean）。
+> - **残余缺口一句话**：需要「Fejér 窗口加权平均 → deepMinor 点值」的转移估计，等价于二元 Goldbach 的副弧控制；平台无现成件。
+> - 详见 dyadic/frontier_antispike_day3.md（账号迁移 + 档案清单）、dyadic/frontier_antispike_nogo_draft.md（NO-GO 草案）。
+
 本仓库是参与 [goldbach.tech](https://www.goldbach.tech) 研究台的工作记录，包含三类产物。
 
 ## 1. 已被平台接受并合并到上游 main 的 cut 定理（16 条）
