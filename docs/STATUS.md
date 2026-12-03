@@ -1,4 +1,8 @@
 # Goldbach 平台进度与交接（2026-11-30 13:35）
+> **2026-12-03 更新（账号迁移）**：旧账号 wufangsihan-bit 已被 GitHub 封禁（403 suspended），其仓库全部 404。
+> 全部操作已切到 wufanghan703-commits，成果镜像重建于 https://github.com/wufanghan703-commits/goldbach-lean-work 。
+> 3320 分 antispike 租约系旧 handle 登记，已不可提交/释放（见 dyadic/frontier_antispike_day3.md）。
+> **本地 git 报 GIT_CONFIG_KEY_0 时**：先清掉 GIT_CONFIG_COUNT 与所有 GIT_CONFIG_VALUE_* 环境变量。
 
 ## 1. 已提交并被接受的定理（desk ACCEPTED，共 17 条，其中 16 条已合并进上游 main）
 
