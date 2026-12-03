@@ -51,4 +51,4 @@ wideArcs(n) = {t : ∃ q a, 1≤q≤⌊n^{1/3}⌋, a≤q, (a,q)=1, |t−a/q| ≤
 - 直接在本仓库提 PR，或在 https://www.goldbach.tech 领同一个任务（3320 分）——**但请先看平台 claim 状态**，我们目前持有租约：`wufangsihan-bit` / branch `goldbach/L-goldbach-frontier-antispike-shift-transfer/633c9f01`。若你证出 A/B/C 任一条，把文件发我（或在平台提交），我并入并署名。
 - 相关平台模块（都已验证、可直接 import）：`FrontierMomentAntispikeBridge`、`FrontierUncondDeepSecondMoment`、`ShiftFrozenEvenAverage`、`TruncatedFejerArcFloor`、`DeepEvenFejerLocalEnergy`、`FrontierDeepMangoldtSwap`、`AntispikeOptimalWeight`、`AntispikeSharedCoefficientError`。
 
-— lead / wufangsihan-bit，2026-12-03
+— lead / wufanghan703-commits，2026-12-03

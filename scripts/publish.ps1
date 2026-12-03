@@ -5,7 +5,7 @@ $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 $repo = Resolve-Path (Join-Path $here "..")
 $git = "git"
 & $git -C $repo add -A
-& $git -C $repo -c user.name=wufangsihan-bit -c user.email=288261080+wufangsihan-bit@users.noreply.github.com commit -m $Message
+& $git -C $repo -c user.name=wufanghan703-commits -c user.email=wufanghan703-commits@users.noreply.github.com commit -m $Message
 for ($i = 0; $i -lt 5; $i++) {
   & $git -C $repo push $Remote $Branch
   if ($LASTEXITCODE -eq 0) { Write-Host "pushed"; exit 0 }

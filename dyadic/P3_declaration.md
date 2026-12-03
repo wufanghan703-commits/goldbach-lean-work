@@ -70,4 +70,4 @@ let w := fun p : ℕ => if Nat.Prime p then Real.log (p : ℝ) else 0;
 - 要拿下这 2085 分，需要一个新的解析数论定理（逐窗口二元 Goldbach 相关下界），不属于当前 Lean 形式化可达范围。
 - 因此：**不提交**（提交未证明内容会触发形式化核验失败与信誉损失），租约按用户要求保留，等待策略调整。
 
-*所有 Lean 文件与本文档均发布在 `https://github.com/wufangsihan-bit/goldbach-lean-work` 的 `dyadic/` 目录。*
+*所有 Lean 文件与本文档均发布在 `https://github.com/wufanghan703-commits/goldbach-lean-work` 的 `dyadic/` 目录。*

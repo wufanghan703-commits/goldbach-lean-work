@@ -48,7 +48,7 @@
 
 ## 4. 形式化骨架（独立工作，不再对应可得分任务）
 
-`gb2\lean\Conjectures\Goldbach\LinnikTwelveWeightedLowerDev.lean`：101 条声明、`lake env lean` exit 0、目标定理为 `sorry` 骨架（**绝不提交**）。已把平台命题归约为一条显式不等式（`weighted_bound_of_density` / `LinnikTwelveWeightedLowerGrh_of_density`）。镜像仓库：https://github.com/wufangsihan-bit/goldbach-lean-work（`30f9d51`）。
+`gb2\lean\Conjectures\Goldbach\LinnikTwelveWeightedLowerDev.lean`：101 条声明、`lake env lean` exit 0、目标定理为 `sorry` 骨架（**绝不提交**）。已把平台命题归约为一条显式不等式（`weighted_bound_of_density` / `LinnikTwelveWeightedLowerGrh_of_density`）。镜像仓库：https://github.com/wufanghan703-commits/goldbach-lean-work（`30f9d51`）。
 
 **技术告诫（下一轮必须先处理）**：`Ufn_le_const` 用的是粗界 `4^12 ≈ 1.7e7`（来自 `bad_le_pow : bad j ≤ 4^j` 与 `Le ≥ 3`），而 `Ufn` 的真实量级应是 `N·log²N·O((21/20)^d)`（对 r 求和时 `C(d,r)·(1/5)^r·4^(12-r)` 会把 4^12 压成 `4^12·(1+1/20)^d/4^d ≈ 16·1.63^d`）。因此当前 `weighted_bound_of_density` 的充分条件比论文条件强了约 6 个数量级，实际上不可达——归约逻辑正确但条件过强。下一轮应先证
 `Ufn_le_sharp : Ufn N d ≤ (N:ℝ)*log²N * ∑ r∈Icc 1 d, |csieve d r| * (4:ℝ)^(12-r) / (Lefn N)^(12-r)`

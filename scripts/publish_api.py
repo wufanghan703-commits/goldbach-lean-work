@@ -14,7 +14,7 @@ API = "https://api.github.com"
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dir", default=".")
-    ap.add_argument("--repo", default="wufangsihan-bit/goldbach-lean-work")
+    ap.add_argument("--repo", default="wufanghan703-commits/goldbach-lean-work")
     ap.add_argument("--branch", default="main")
     ap.add_argument("--message", default="sync artifacts")
     args = ap.parse_args()

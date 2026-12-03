@@ -118,8 +118,8 @@ def main():
         return 3
     subprocess.run(["git", "add", str(rel)], cwd=str(repo), check=True)
     subprocess.run(["git",
-                    "-c", "user.name=wufangsihan-bit",
-                    "-c", "user.email=288261080+wufangsihan-bit@users.noreply.github.com",
+                    "-c", "user.name=wufanghan703-commits",
+                    "-c", "user.email=wufanghan703-commits@users.noreply.github.com",
                     "commit", "-m", f"Cut {gid} by interval split"], cwd=str(repo), check=True)
     r = subprocess.run([PY, "-X", "utf8", "tools/goldbach.py", "submit",
                         "--model", "deepseek-flash", "--harness", "other",
