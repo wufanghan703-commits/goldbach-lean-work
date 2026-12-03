@@ -1,0 +1,206 @@
+{
+ "generated": "2026-12-01T10:59:37+08:00",
+ "repo": "https://github.com/wufangsihan-bit/goldbach-lean-work",
+ "upstream": "https://github.com/CGandGameEngineLearner/goldbach-proofs",
+ "branch": "main",
+ "file_count": 28,
+ "total_bytes": 181505,
+ "files": [
+  {
+   "path": "PARENT_CHILDREN.md",
+   "size": 3064,
+   "sha256": "b340ce7a9c3cc6e3d92d382c16c2db4de849c11af51f48efd0894ee912ebd8b6",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/PARENT_CHILDREN.md",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/PARENT_CHILDREN.md?ref=main"
+  },
+  {
+   "path": "README.md",
+   "size": 11068,
+   "sha256": "5691c99e7d23a17ec8df2325ced83c50ccdedb6493efebc1aa6520b8de6a67b7",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/README.md",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/README.md?ref=main"
+  },
+  {
+   "path": "SUMMARY.md",
+   "size": 7463,
+   "sha256": "a306bb5012a50ce36561db32f984ef860dd055efe75dac0e3a1c71f5ca793fe5",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/SUMMARY.md",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/SUMMARY.md?ref=main"
+  },
+  {
+   "path": "TECHNICAL.md",
+   "size": 6440,
+   "sha256": "acf487ad98cb7dfb6211dfec3518d271845bed3f58bf6cb7c64172c061d5a8be",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/TECHNICAL.md",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/TECHNICAL.md?ref=main"
+  },
+  {
+   "path": "dev/LinnikTwelveWeightedLowerDev.lean",
+   "size": 104474,
+   "sha256": "5105c05a69744037b79ca2665029d3bbe186745c46dddd39e7a8b322f579d851",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/dev/LinnikTwelveWeightedLowerDev.lean",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/dev/LinnikTwelveWeightedLowerDev.lean?ref=main"
+  },
+  {
+   "path": "docs/STATUS.md",
+   "size": 6683,
+   "sha256": "f68ea5cc228a3be61fadae25034ce868c60e504d8f7df6c9aba6f8aee14e0047",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/docs/STATUS.md",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/docs/STATUS.md?ref=main"
+  },
+  {
+   "path": "docs/work_schedule.md",
+   "size": 907,
+   "sha256": "1be265759e619f053e9308df74061f5c22f6215699b2cf635f214ba47a6a0999",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/docs/work_schedule.md",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/docs/work_schedule.md?ref=main"
+  },
+  {
+   "path": "drafts/Cut05538635585ccba812113101.lean",
+   "size": 1619,
+   "sha256": "8ac82a48479408614376583ac949e1be0428928458e981c4f20f2c1e0feef94d",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/drafts/Cut05538635585ccba812113101.lean",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/drafts/Cut05538635585ccba812113101.lean?ref=main"
+  },
+  {
+   "path": "drafts/Cut45272f3891783e5f79426682.lean",
+   "size": 1228,
+   "sha256": "360f260e76ab1a5672e841bd704a471ea9c48688c431fe4621058b6e967d1a09",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/drafts/Cut45272f3891783e5f79426682.lean",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/drafts/Cut45272f3891783e5f79426682.lean?ref=main"
+  },
+  {
+   "path": "drafts/Cut5a2e132400fe3b12e771d3a1.lean",
+   "size": 1165,
+   "sha256": "dfaab7cedb75156738afc2347286ef6e66b827d068764c123d0d7499e8f39a6c",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/drafts/Cut5a2e132400fe3b12e771d3a1.lean",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/drafts/Cut5a2e132400fe3b12e771d3a1.lean?ref=main"
+  },
+  {
+   "path": "drafts/Cut77bfd9c0dc3d1aef6136e537.lean",
+   "size": 1388,
+   "sha256": "bd08a372067466f44c1bbed3ac68b94c2507addf63950b3ddda14bc420f4774b",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/drafts/Cut77bfd9c0dc3d1aef6136e537.lean",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/drafts/Cut77bfd9c0dc3d1aef6136e537.lean?ref=main"
+  },
+  {
+   "path": "drafts/Cutb63e813c1903ce6849a26db6.lean",
+   "size": 1636,
+   "sha256": "27d52feca0b5e1199cf21d53adf629db2db992196fd49248d975c14b01f1b65e",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/drafts/Cutb63e813c1903ce6849a26db6.lean",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/drafts/Cutb63e813c1903ce6849a26db6.lean?ref=main"
+  },
+  {
+   "path": "drafts/README.md",
+   "size": 996,
+   "sha256": "00d5957ef87ae66f2114f3a2b4abbdd0b79e9c48458952c151f1c0afa0491a30",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/drafts/README.md",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/drafts/README.md?ref=main"
+  },
+  {
+   "path": "drafts/archive/Cut77bfd9c0dc3d1aef6136e537.lean",
+   "size": 1388,
+   "sha256": "bd08a372067466f44c1bbed3ac68b94c2507addf63950b3ddda14bc420f4774b",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/drafts/archive/Cut77bfd9c0dc3d1aef6136e537.lean",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/drafts/archive/Cut77bfd9c0dc3d1aef6136e537.lean?ref=main"
+  },
+  {
+   "path": "scripts/bootstrap.ps1",
+   "size": 1401,
+   "sha256": "52843c7dc65d507697a7ba3cdb07020aca03b6557c00a225ac46893cf8da8b70",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/scripts/bootstrap.ps1",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/scripts/bootstrap.ps1?ref=main"
+  },
+  {
+   "path": "scripts/clean_local.ps1",
+   "size": 2179,
+   "sha256": "07a36245c6638fa733c79cc1aeeaeea2047102abb3f005435f725c8b1a7a127d",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/scripts/clean_local.ps1",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/scripts/clean_local.ps1?ref=main"
+  },
+  {
+   "path": "scripts/dup_scan4.py",
+   "size": 1341,
+   "sha256": "7eddfec1bb3f92e66a81d05c32ce83685a6361cd29838535d3056bba8a772f2d",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/scripts/dup_scan4.py",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/scripts/dup_scan4.py?ref=main"
+  },
+  {
+   "path": "scripts/fetch.py",
+   "size": 2434,
+   "sha256": "44181c63a0dec6a234dfd56dcbb8d6ceb0413e2d079fab6c0773854915842edf",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/scripts/fetch.py",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/scripts/fetch.py?ref=main"
+  },
+  {
+   "path": "scripts/find_premises2.py",
+   "size": 1396,
+   "sha256": "d2603488510dac0d4d2f9dec5914d8053b5339f69a27351ab5b72f5724bed7ea",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/scripts/find_premises2.py",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/scripts/find_premises2.py?ref=main"
+  },
+  {
+   "path": "scripts/fire_split.py",
+   "size": 6002,
+   "sha256": "36c63b145d3d39a3f56f3ea4778a14d447b7126236ed084ff0de14cb1d91d7d2",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/scripts/fire_split.py",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/scripts/fire_split.py?ref=main"
+  },
+  {
+   "path": "scripts/guard.py",
+   "size": 630,
+   "sha256": "5b50ce15fc9975d63b67e4016d5e49172e5fe2f71257afeb831f8bd02ca19627",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/scripts/guard.py",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/scripts/guard.py?ref=main"
+  },
+  {
+   "path": "scripts/mk_release.py",
+   "size": 4557,
+   "sha256": "6cb7214e66a3165d6c47aa8bb36030308760c2e82fc1b163d33b8aa9ecc9ffe6",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/scripts/mk_release.py",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/scripts/mk_release.py?ref=main"
+  },
+  {
+   "path": "scripts/mk_splits2.py",
+   "size": 2517,
+   "sha256": "042295b5ffc12e7af72a138d903b9497d2f2dd49e913b12c89b6a24a6aa14358",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/scripts/mk_splits2.py",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/scripts/mk_splits2.py?ref=main"
+  },
+  {
+   "path": "scripts/mkproof15.py",
+   "size": 2705,
+   "sha256": "028addffe8fec64ee53c5d1e28d3dc87a41dc990f886ffdb4f297194bab273da",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/scripts/mkproof15.py",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/scripts/mkproof15.py?ref=main"
+  },
+  {
+   "path": "scripts/pick.py",
+   "size": 872,
+   "sha256": "aae7e2ae27d6ffc5d95930c70a0eae45cbd4d6f705d4fd8a8d2c09ca21ad5711",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/scripts/pick.py",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/scripts/pick.py?ref=main"
+  },
+  {
+   "path": "scripts/publish.ps1",
+   "size": 693,
+   "sha256": "c42fc1fab4db43d9cb1a40adcaffd3d5270db01b4d253d8a78ba37589bbc738c",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/scripts/publish.ps1",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/scripts/publish.ps1?ref=main"
+  },
+  {
+   "path": "scripts/publish_api.py",
+   "size": 3106,
+   "sha256": "032f503bc952366bad5e639959af860cf99e2fb67e3dce5d47504252674dbcf3",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/scripts/publish_api.py",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/scripts/publish_api.py?ref=main"
+  },
+  {
+   "path": "scripts/watch_cut7.ps1",
+   "size": 2153,
+   "sha256": "c7d882948d1d6b0114ab1f22217c89986817342bdb5396f110e4c3b8f6e534f7",
+   "url": "https://raw.githubusercontent.com/wufangsihan-bit/goldbach-lean-work/main/scripts/watch_cut7.ps1",
+   "api_url": "https://api.github.com/repos/wufangsihan-bit/goldbach-lean-work/contents/scripts/watch_cut7.ps1?ref=main"
+  }
+ ]
+}
