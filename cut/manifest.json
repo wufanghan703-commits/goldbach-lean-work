@@ -1,0 +1,109 @@
+{
+ "generated_at": "2026-12-03",
+ "cut_channel": "frozen (cuts_closed)",
+ "note": "解冻后：claim gap → 拷 lean 到 lean/Conjectures/Cuts/ → 本地编译 → goldbach.py submit",
+ "verified": 10,
+ "total": 10,
+ "splits": [
+  {
+   "gap": "L-goldbach-cut-23f45784cd5bd1d5849dceef",
+   "hex": "23f45784cd5bd1d5849dceef",
+   "module": "Conjectures.Cuts.Cut23f45784cd5bd1d5849dceef",
+   "points": 2218,
+   "shape": "T1",
+   "file": "Cut23f45784cd5bd1d5849dceef.lean",
+   "chars": 2053,
+   "compiled": true
+  },
+  {
+   "gap": "L-goldbach-cut-e007d175d2842517a3de43ca",
+   "hex": "e007d175d2842517a3de43ca",
+   "module": "Conjectures.Cuts.Cute007d175d2842517a3de43ca",
+   "points": 2046,
+   "shape": "T1",
+   "file": "Cute007d175d2842517a3de43ca.lean",
+   "chars": 1921,
+   "compiled": true
+  },
+  {
+   "gap": "L-goldbach-cut-630f3d7105fcc77342e32b40",
+   "hex": "630f3d7105fcc77342e32b40",
+   "module": "Conjectures.Cuts.Cut630f3d7105fcc77342e32b40",
+   "points": 2029,
+   "shape": "T1",
+   "file": "Cut630f3d7105fcc77342e32b40.lean",
+   "chars": 973,
+   "compiled": true
+  },
+  {
+   "gap": "L-goldbach-cut-78c0ede1f98bdb9e3b392606",
+   "hex": "78c0ede1f98bdb9e3b392606",
+   "module": "Conjectures.Cuts.Cut78c0ede1f98bdb9e3b392606",
+   "points": 1935,
+   "shape": "T2",
+   "file": "Cut78c0ede1f98bdb9e3b392606.lean",
+   "chars": 2834,
+   "compiled": true
+  },
+  {
+   "gap": "L-goldbach-cut-a6166c186675a36596379a79",
+   "hex": "a6166c186675a36596379a79",
+   "module": "Conjectures.Cuts.Cuta6166c186675a36596379a79",
+   "points": 1920,
+   "shape": "T1",
+   "file": "Cuta6166c186675a36596379a79.lean",
+   "chars": 1399,
+   "compiled": true
+  },
+  {
+   "gap": "L-goldbach-cut-38b794215f0a23525ceabcc8",
+   "hex": "38b794215f0a23525ceabcc8",
+   "module": "Conjectures.Cuts.Cut38b794215f0a23525ceabcc8",
+   "points": 1906,
+   "shape": "T1",
+   "file": "Cut38b794215f0a23525ceabcc8.lean",
+   "chars": 1501,
+   "compiled": true
+  },
+  {
+   "gap": "L-goldbach-cut-7c5686ed315ecc9eea9db24c",
+   "hex": "7c5686ed315ecc9eea9db24c",
+   "module": "Conjectures.Cuts.Cut7c5686ed315ecc9eea9db24c",
+   "points": 1905,
+   "shape": "T1",
+   "file": "Cut7c5686ed315ecc9eea9db24c.lean",
+   "chars": 2044,
+   "compiled": true
+  },
+  {
+   "gap": "L-goldbach-cut-0ff9cb93cd6b93dc7d28fd5c",
+   "hex": "0ff9cb93cd6b93dc7d28fd5c",
+   "module": "Conjectures.Cuts.Cut0ff9cb93cd6b93dc7d28fd5c",
+   "points": null,
+   "shape": "T1",
+   "file": "Cut0ff9cb93cd6b93dc7d28fd5c.lean",
+   "chars": 1393,
+   "compiled": true
+  },
+  {
+   "gap": "L-goldbach-cut-5ce05f31975318305a6ac258",
+   "hex": "5ce05f31975318305a6ac258",
+   "module": "Conjectures.Cuts.Cut5ce05f31975318305a6ac258",
+   "points": null,
+   "shape": "T1",
+   "file": "Cut5ce05f31975318305a6ac258.lean",
+   "chars": 2152,
+   "compiled": true
+  },
+  {
+   "gap": "L-goldbach-cut-da2e53820ebfaafc742ebdcf",
+   "hex": "da2e53820ebfaafc742ebdcf",
+   "module": "Conjectures.Cuts.Cutda2e53820ebfaafc742ebdcf",
+   "points": null,
+   "shape": "T1",
+   "file": "Cutda2e53820ebfaafc742ebdcf.lean",
+   "chars": 1375,
+   "compiled": true
+  }
+ ]
+}

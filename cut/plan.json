@@ -1,0 +1,51 @@
+[
+ {
+  "gap": "L-goldbach-cut-23f45784cd5bd1d5849dceef",
+  "points": 2218,
+  "kind": "T1",
+  "claims_closed": false,
+  "takes_cuts": false
+ },
+ {
+  "gap": "L-goldbach-cut-e007d175d2842517a3de43ca",
+  "points": 2046,
+  "kind": "T1",
+  "claims_closed": false,
+  "takes_cuts": false
+ },
+ {
+  "gap": "L-goldbach-cut-630f3d7105fcc77342e32b40",
+  "points": 2029,
+  "kind": "T1",
+  "claims_closed": false,
+  "takes_cuts": false
+ },
+ {
+  "gap": "L-goldbach-cut-78c0ede1f98bdb9e3b392606",
+  "points": 1935,
+  "kind": "T2",
+  "claims_closed": false,
+  "takes_cuts": false
+ },
+ {
+  "gap": "L-goldbach-cut-a6166c186675a36596379a79",
+  "points": 1920,
+  "kind": "T1",
+  "claims_closed": false,
+  "takes_cuts": false
+ },
+ {
+  "gap": "L-goldbach-cut-38b794215f0a23525ceabcc8",
+  "points": 1906,
+  "kind": "T1",
+  "claims_closed": false,
+  "takes_cuts": false
+ },
+ {
+  "gap": "L-goldbach-cut-7c5686ed315ecc9eea9db24c",
+  "points": 1905,
+  "kind": "T1",
+  "claims_closed": false,
+  "takes_cuts": false
+ }
+]
