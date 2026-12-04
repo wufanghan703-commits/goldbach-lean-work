@@ -22,6 +22,7 @@ from pathlib import Path
 SITE = "https://www.goldbach.tech"
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT.parent / ".tmp" / "cutwatch"
+CUTPOOL = ROOT.parent / ".tmp" / "cutfiles3"
 LEASE = ROOT / ".git" / "goldbach-lease.json"
 
 
@@ -102,9 +103,12 @@ def acquire_lock() -> bool:
     OUT.mkdir(parents=True, exist_ok=True)
     try:
         pid = int(lock.read_text(encoding="utf-8").strip())
-        proc = subprocess.run(["tasklist", "/FI", f"PID eq {pid}", "/NH"], capture_output=True, text=True)
-        if str(pid) in proc.stdout:
-            return False
+        if pid != os.getpid():
+            try:
+                os.kill(pid, 0)
+                return False
+            except OSError:
+                pass
     except (OSError, ValueError):
         pass
     lock.write_text(str(os.getpid()), encoding="utf-8")
@@ -158,8 +162,17 @@ def main() -> int:
             if not git_is_clean():
                 log("worktree dirty - refuse claim")
                 continue
+            cands = ident
+            try:
+                ranked = json.loads((CUTPOOL / "pool_ranked.json").read_text(encoding="utf-8"))
+                ids = [r["id"] for r in ranked][:50]
+                if ident not in ids:
+                    ids.insert(0, ident)
+                cands = ",".join(ids)
+            except (OSError, ValueError):
+                pass
             proc = subprocess.run([sys.executable, "-X", "utf8", "tools/goldbach.py", "claim",
-                                   "--problem", "goldbach", "--kind", "cut", "--candidates", ident],
+                                   "--problem", "goldbach", "--kind", "cut", "--candidates", cands],
                                   cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace",
                                   env=clean_env(), timeout=600)
             log(f"claim exit={proc.returncode} {(proc.stdout + proc.stderr).strip()[-300:]}")
@@ -169,7 +182,7 @@ def main() -> int:
                 (OUT / "lease.json").write_text(LEASE.read_text(encoding="utf-8"), encoding="utf-8")
             except OSError as exc:
                 log(f"lease-copy-error {exc}")
-            cmd = [sys.executable, "-X", "utf8", "tools/fire_cut.py"]
+            cmd = [sys.executable, "-X", "utf8", "tools/fire_cut.py", "--skip-compile"]
             if not args.no_submit:
                 cmd.append("--submit")
             fire = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8",

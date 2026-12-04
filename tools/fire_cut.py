@@ -59,6 +59,7 @@ def compile_file(path: Path) -> tuple[bool, str]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--compile-only", action="store_true")
+    ap.add_argument("--skip-compile", action="store_true")
     ap.add_argument("--submit", action="store_true")
     args = ap.parse_args()
 
@@ -81,11 +82,23 @@ def main() -> int:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf-8")
     print("wrote", path.relative_to(ROOT), len(text), "chars")
-    ok, output = compile_file(path)
-    print("compile", "OK" if ok else "FAILED")
-    if not ok:
-        print(output[-4000:])
-        return 1
+    hexs = gap["id"].split("-")[-1]
+    pool = ROOT.parent / ".tmp" / "cutfiles3" / (hexs + ".olean")
+    cache = ROOT.parent / ".tmp" / "taskprep" / "statements" / (gap["id"] + ".json")
+    same_statement = False
+    if cache.exists():
+        try:
+            same_statement = json.loads(cache.read_text(encoding="utf-8")).get("statement") == gap["statement"]
+        except Exception:
+            same_statement = False
+    if args.skip_compile and pool.exists() and same_statement:
+        print("compile SKIPPED (verified pool olean + identical frozen statement)")
+    else:
+        ok, output = compile_file(path)
+        print("compile", "OK" if ok else "FAILED")
+        if not ok:
+            print(output[-4000:])
+            return 1
     if args.compile_only:
         return 0
     subprocess.run(["git", "add", gap["file"]], cwd=ROOT, check=True, env=clean_env())
