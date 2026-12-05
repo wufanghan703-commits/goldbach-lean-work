@@ -1,4 +1,4 @@
-# Cut fire pipeline (2026-12-04)
+﻿# Cut fire pipeline (2026-12-04)
 
 The cut channel on the desk is frozen (`takes_cuts: false` for every task, PR #6796
 still open).  This directory contains the machinery that is ready to fire the moment
@@ -36,3 +36,12 @@ they are blacklisted in `.tmp/cutfiles3/blacklist.json` and are not retried.
 
 - Platform writes go through `python tools/goldbach.py …` only; no public branch or PR.
 - GitHub writes follow `ANTI_BAN_RULES`: batch commits, one write at a time, no CI polling.
+
+
+## 2026-12-06 update: 166-shot pool
+
+- Generator: `splforall.py` (universal-threshold split: pick interior C inside a numeric window taken from hypotheses; premises `x <= C` / `C < x`; assembly `by_cases`).
+- 166 of 220 currently available cut tasks in the pool at `.tmp/cutfiles4`; all 166 compile (olean verified) against Lean 4.36.0 + the locked Mathlib manifest.
+- Firing path moved to `fire_pool.py`: read lease -> copy pool file to the desk path -> reuse verified olean (compile only if missing) -> commit as `wufanghan703-commits` -> `tools/goldbach.py submit`. Do NOT use `fire_cut.py` for these: it re-splits with the older PREFIX/BASE splitter.
+- Selection is done by `cutwatch4/watch.py` (3 s poll, pool-priority, highest points first) and kept alive by the `gb-cutwatch` scheduled task (2 min heartbeat check).
+
